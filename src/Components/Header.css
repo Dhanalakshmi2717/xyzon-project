@@ -1,0 +1,54 @@
+.header {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #0a1a44;
+}
+
+.nav a {
+  cursor: pointer;
+}
+
+.auth {
+  display: flex;
+  gap: 10px;
+}
+
+.signin {
+  border: 1px solid #0a1a44;
+  background: transparent;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #0a1a44;
+}
+
+.signup {
+  background: #ff7a2f;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+}
+
